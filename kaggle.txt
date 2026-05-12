@@ -1,0 +1,13 @@
+
+
+https://www.kaggle.com/datasets/eoinedge/ai-mechanic-engine-condition-audio-fault-finding
+
+
+
+
+
+
+
+
+
+python "C:\Users\mosta\Downloads\engine_inference_ui.py"
